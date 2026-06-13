@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.joblib
+data/transactions.csv
+models/*.png
+.ipynb_checkpoints/
+.env
+venv/
